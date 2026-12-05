@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamHome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Dream<span>Home</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div>
+                <h1>Find Your Dream Home</h1>
+                <p>Discover beautiful homes and apartments in your favourite locations.</p>
+                <a href="#properties" class="btn">Explore Properties</a>
+            </div>
+        </section>
+
+        <section class="search">
+            <input type="text" placeholder="Enter Location">
+
+            <select>
+                <option>Property Type</option>
+                <option>Apartment</option>
+                <option>House</option>
+                <option>Villa</option>
+            </select>
+
+            <select>
+                <option>Select Budget</option>
+                <option>Under ₹50 Lakh</option>
+                <option>₹50 Lakh - ₹1 Crore</option>
+                <option>Above ₹1 Crore</option>
+            </select>
+
+            <button class="btn">Search</button>
+        </section>
+
+        <section class="section" id="properties">
+            <div class="heading">
+                <h2>Latest Properties</h2>
+                <p>Explore our recently added properties.</p>
+            </div>
+
+            <div class="property-container">
+
+                <article class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Modern family house">
+                    <div class="property-info">
+                        <h3>Modern Family House</h3>
+                        <p>Gurugram, Haryana</p>
+                        <p>3 Beds | 2 Baths</p>
+                        <h3>₹95 Lakh</h3>
+                        <a href="#contact">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Modern apartment interior">
+                    <div class="property-info">
+                        <h3>City View Apartment</h3>
+                        <p>Delhi, India</p>
+                        <p>2 Beds | 2 Baths</p>
+                        <h3>₹72 Lakh</h3>
+                        <a href="#contact">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800" alt="Beautiful modern villa">
+                    <div class="property-info">
+                        <h3>Green Garden Villa</h3>
+                        <p>Jaipur, Rajasthan</p>
+                        <p>4 Beds | 3 Baths</p>
+                        <h3>₹1.4 Crore</h3>
+                        <a href="#contact">View Details</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section agents" id="agents">
+            <div class="heading">
+                <h2>Our Featured Agents</h2>
+                <p>Meet our experienced property agents.</p>
+            </div>
+
+            <div class="agent-container">
+
+                <article class="agent-card">
+                    <div class="avatar">AS</div>
+                    <h3>Aarav Sharma</h3>
+                    <p>Senior Property Agent</p>
+                    <p>Residential Properties</p>
+                </article>
+
+                <article class="agent-card">
+                    <div class="avatar">PV</div>
+                    <h3>Priya Verma</h3>
+                    <p>Property Specialist</p>
+                    <p>Homes and Apartments</p>
+                </article>
+
+                <article class="agent-card">
+                    <div class="avatar">RM</div>
+                    <h3>Rohan Mehta</h3>
+                    <p>Commercial Agent</p>
+                    <p>Commercial Properties</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="heading">
+                <h2>Why Choose Us?</h2>
+                <p>We make finding your dream home simple.</p>
+            </div>
+
+            <div class="benefit-container">
+                <article class="benefit-card">
+                    <h3>Trusted Experts</h3>
+                    <p>Get help from experienced property agents.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <h3>Wide Selection</h3>
+                    <p>Explore different types of properties.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <h3>24/7 Support</h3>
+                    <p>We are always ready to help you.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <h3>Best Deals</h3>
+                    <p>Find properties according to your budget.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div>
+                <h2>1200+</h2>
+                <p>Properties Listed</p>
+            </div>
+            <div>
+                <h2>850+</h2>
+                <p>Happy Clients</p>
+            </div>
+            <div>
+                <h2>15</h2>
+                <p>Expert Agents</p>
+            </div>
+            <div>
+                <h2>10+</h2>
+                <p>Years Experience</p>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="heading">
+                <h2>Contact Us</h2>
+                <p>Have questions? Send us a message.</p>
+            </div>
+
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+
+                <button class="btn" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Dream<span>Home</span></h2>
+        <p>Helping you find your dream home.</p>
+        <p>© 2026 DreamHome. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
